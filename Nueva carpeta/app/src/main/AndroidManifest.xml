@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.ejemplo.divertido">
+
+    <application
+        android:allowBackup="true"
+        android:label="Rebote TV"
+        android:supportsRtl="true">
+
+        <service
+            android:name=".ReboteDreamService"
+            android:exported="true"
+            android:label="Rebote Salvapantallas"
+            android:permission="android.permission.BIND_DREAM_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.dreams.DreamService" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>
